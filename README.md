@@ -78,6 +78,17 @@ if needed.
 By default, scmpuff will also define a few handy shortcuts to save your fingers,
 e.g. `ga`, `gd`, `gco`.  Check your aliases to see what they are.
 
+### Open a numbered file in an editor
+
+To use the file numbers from `gs` with an editor or another command, add this
+optional alias to your shell startup file after the scmpuff setup:
+
+    alias ge='scmpuff exec --'
+
+Then run `gs` to list the current changes and use `ge vim 1` to open the file
+numbered `1` in Vim. This alias also works with `--aliases=false` if you run
+`scmpuff_status` in place of `gs`.
+
 
 ## FAQ
 
